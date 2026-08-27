@@ -1,0 +1,12 @@
+{
+  "domain": "indoor_walking_tracker",
+  "name": "Home Assistant Indoor Walking Tracker",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/lovwyr/ha-indoor-walking-tracker",
+  "integration_type": "hub",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/lovwyr/ha-indoor-walking-tracker/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

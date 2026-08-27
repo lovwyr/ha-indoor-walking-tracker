@@ -1,0 +1,8 @@
+{
+  "name": "Home Assistant Indoor Walking Tracker",
+  "content_in_root": false,
+  "domains": [
+    "sensor"
+  ],
+  "homeassistant": "2024.1.0"
+}

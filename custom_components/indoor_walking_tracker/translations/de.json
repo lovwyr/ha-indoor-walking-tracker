@@ -1,0 +1,16 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Indoor Walking Tracker",
+        "description": "Richte deine Indoor-Walking-Tracker-Instanz ein.",
+        "data": {
+          "name": "Name"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Der Indoor Walking Tracker ist bereits eingerichtet."
+    }
+  }
+}
